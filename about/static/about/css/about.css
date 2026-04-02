@@ -1,0 +1,61 @@
+body {
+    background: #2c2c2c;
+    margin: 0; /* Important to remove default gaps */
+    color: #fff;
+    font-family: sans-serif;
+    display:flex;
+}
+
+aside {
+    float: left;
+    background: #181818;
+    width: 20%;
+    padding: 2.5%;
+    height: 100vh;
+    color: #fff;
+    border-right: 5px solid #4d4d4d;
+}
+
+/* This creates the space for the right side */
+.main-content {
+    margin-left: 25%; /* Pushes content past the sidebar */
+    padding: 40px;
+    display: flex;    /* Makes image and text stay side-by-side */
+    gap: 30px;        /* Space between image and text */
+}
+
+/* This makes the picture "mini" */
+.mini-pic {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.text-area {
+    flex: 1;
+}
+
+aside ul {list-style:none}
+aside ul li {
+     color:#fff;
+     display:block;
+     margin-top:20px;
+     transition: all .6s ease;
+}
+
+aside ul li:hover,aside ul a:hover{
+    color:#ed5959;
+    text-decoration: none;
+    transform: scale(1.05);
+}
+button {
+    margin-left:auto;
+}
+
+main .features {
+    float:left;
+    color:#fff;
+    margin-top:100px;
+    text-align:center;
+    width:75%;
+}
